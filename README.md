@@ -10,6 +10,3 @@ Many hospitals still run on paper: records get lost, duplicated, or reach the pe
 
 Each person sees only what they need for their role: administrators, doctors, nurses, social workers, stretcher bearers, human resources, and patients' families.
 
-## About this repository
-
-This is the front end, built with **Flutter**. The API lives in [connectcare-backend](https://github.com/IsaiDev00/connectcare-backend).
